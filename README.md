@@ -1,0 +1,2 @@
+# MoodyMagic
+Finance based coding
